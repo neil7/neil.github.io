@@ -25,8 +25,8 @@
     - Privacy-Preserving ML
     - Distributed Systems
 
-- title: "TheoremView: Enhanced Mathematical Document Search"
-  authors: "Neil Sharma and collaborators"
+- title: "TheoremView: A Framework for Extracting Theorem-Like Environments from Raw PDFs"
+  authors: "Shrey Mishra, Neil Sharma, Antoine Gauquier, Pierre Senellart"
   venue: "ECIR 2025 - European Conference on Information Retrieval"
   year: 2025
   status: "accepted"
@@ -47,8 +47,8 @@
     - Document Understanding
     - NLP
 
-- title: "MERIT: Multimodal Embedding for Retrieval and Information Tasks"
-  authors: "Neil Sharma and collaborators"
+- title: "MERIT: Multimodal Enhanced Retrieval and Integration of Text and Images"
+  authors: "Neil Sharma, Naman Mittal, Manjot Singh"
   venue: "ISAI 2025 - International Symposium on Artificial Intelligence"
   year: 2025
   status: "accepted"
@@ -69,11 +69,11 @@
     - Information Retrieval
     - Transfer Learning
 
-- title: "DIVERGEMENT: Novel Approaches to Data Analysis"
-  authors: "Neil Sharma and collaborators"
+- title: "DIVERGEMENT: Domain-Tailored, Small-Model Natural Language to SQL Pipeline for Space Research Domain"
+  authors: "Garv Tibrewal, Neil Sharma, Naman Mittal"
   venue: "AusDM 2025 - Australasian Data Mining Conference"
   year: 2025
-  status: "under_review"
+  status: "submitted"
   type: "conference"
   links:
     pdf: "#"
