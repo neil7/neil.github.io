@@ -1,0 +1,110 @@
+# Research Projects
+# This file contains structured data about your research projects
+
+- name: "Caffeine: Federated Unlearning System"
+  description: "Computationally efficient methods for removing data influence from federated learning models"
+  status: "active"
+  period: "2023 - Present"
+  institution: "University of Oregon - Distopia Lab"
+  role: "Lead Researcher"
+  technologies:
+    - PyTorch
+    - Python
+    - Distributed Systems
+    - Privacy-Preserving ML
+  links:
+    paper: "assets/pdf/caffeine_middleware2025.pdf"
+    code: "#"
+  highlights:
+    - "Developed novel algorithms for efficient federated unlearning"
+    - "Achieved significant speedup compared to retraining approaches"
+    - "Provided formal privacy guarantees"
+    - "Paper accepted at Middleware 2025 Doctoral Symposium"
+
+- name: "ISRO ChatBot: Multimodal RAG System"
+  description: "Multimodal retrieval-augmented generation system for technical documentation"
+  status: "completed"
+  period: "2023"
+  institution: "Indian Space Research Organisation (ISRO)"
+  role: "Research Fellow"
+  technologies:
+    - Large Language Models
+    - RAG (Retrieval-Augmented Generation)
+    - Vector Databases
+    - Multimodal AI
+    - LangChain
+  links:
+    demo: "#"
+  highlights:
+    - "Built chatbot for ISRO technical documentation"
+    - "Integrated text and image understanding"
+    - "Deployed for use by ISRO personnel"
+    - "Improved knowledge accessibility across departments"
+
+- name: "TheoremView: Mathematical Document Search"
+  description: "Advanced search system for mathematical and technical documents"
+  status: "completed"
+  period: "2024"
+  institution: "University of Oregon"
+  role: "Researcher"
+  technologies:
+    - Information Retrieval
+    - NLP
+    - Mathematical Formula Understanding
+    - Python
+  links:
+    paper: "assets/pdf/theoremview_ecir2025.pdf"
+    code: "#"
+  highlights:
+    - "Novel approach to mathematical content retrieval"
+    - "Combined traditional IR with formula understanding"
+    - "Paper accepted at ECIR 2025"
+
+- name: "Video Surveillance Anomaly Detection"
+  description: "Real-time anomaly detection in video surveillance systems"
+  status: "completed"
+  period: "2022"
+  institution: "MNIT Jaipur"
+  role: "Research Intern"
+  technologies:
+    - Computer Vision
+    - Deep Learning
+    - TensorFlow
+    - OpenCV
+  highlights:
+    - "Built real-time anomaly detection models"
+    - "Optimized for edge device deployment"
+    - "Achieved high accuracy on benchmark datasets"
+
+- name: "Employee Attrition Prediction"
+  description: "Machine learning models for predicting employee turnover"
+  status: "completed"
+  period: "2020-2021"
+  institution: "Chubb Insurance"
+  role: "Data Analyst/ML Engineer"
+  technologies:
+    - Scikit-learn
+    - Python
+    - Statistical Analysis
+    - Feature Engineering
+  highlights:
+    - "Developed interpretable ML models"
+    - "High accuracy in predicting at-risk employees"
+    - "Provided actionable insights for HR department"
+
+- name: "Cell Phone Sentiment Analysis"
+  description: "NLP models for analyzing customer sentiment in product reviews"
+  status: "completed"
+  period: "2020"
+  institution: "Academic Project"
+  role: "Researcher"
+  technologies:
+    - Natural Language Processing
+    - Sentiment Analysis
+    - Python
+    - BERT
+  highlights:
+    - "Aspect-based sentiment analysis"
+    - "Comparative analysis across phone models"
+    - "Insights for product development"
+

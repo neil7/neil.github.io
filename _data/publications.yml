@@ -1,0 +1,89 @@
+# Publications data file
+# This file contains structured data about your publications
+# It can be used to automatically generate publication lists
+
+- title: "Caffeine: Computationally Efficient Federated Unlearning"
+  authors: "Neil Sharma"
+  venue: "Middleware 2025 - Doctoral Symposium"
+  year: 2025
+  status: "accepted"
+  type: "conference"
+  links:
+    pdf: "assets/pdf/caffeine_middleware2025.pdf"
+    code: "#"
+    slides: "#"
+    doi: "#"
+  abstract: |
+    This work presents Caffeine, a novel approach to federated unlearning that addresses 
+    the computational challenges of removing data influence from distributed machine learning 
+    models. Traditional unlearning methods require complete model retraining, which is 
+    prohibitively expensive in federated settings. Caffeine introduces efficient approximation 
+    algorithms that maintain model performance while providing formal privacy guarantees.
+  keywords:
+    - Federated Learning
+    - Machine Unlearning
+    - Privacy-Preserving ML
+    - Distributed Systems
+
+- title: "TheoremView: Enhanced Mathematical Document Search"
+  authors: "Neil Sharma and collaborators"
+  venue: "ECIR 2025 - European Conference on Information Retrieval"
+  year: 2025
+  status: "accepted"
+  type: "conference"
+  links:
+    pdf: "assets/pdf/theoremview_ecir2025.pdf"
+    code: "#"
+    slides: "#"
+    doi: "#"
+  abstract: |
+    TheoremView introduces a novel approach to mathematical document search and retrieval, 
+    addressing the unique challenges of searching technical mathematical content. The system 
+    combines traditional information retrieval with mathematical formula understanding to 
+    provide more accurate search results for researchers and students.
+  keywords:
+    - Information Retrieval
+    - Mathematical Search
+    - Document Understanding
+    - NLP
+
+- title: "MERIT: Multimodal Embedding for Retrieval and Information Tasks"
+  authors: "Neil Sharma and collaborators"
+  venue: "ISAI 2025 - International Symposium on Artificial Intelligence"
+  year: 2025
+  status: "accepted"
+  type: "conference"
+  links:
+    pdf: "assets/pdf/merit_isai2025.pdf"
+    code: "#"
+    slides: "#"
+    doi: "#"
+  abstract: |
+    MERIT presents a unified framework for learning multimodal embeddings that excel at 
+    both retrieval and downstream information tasks. The approach demonstrates strong 
+    performance across text, image, and structured data modalities, with applications in 
+    search, recommendation, and question answering systems.
+  keywords:
+    - Multimodal Learning
+    - Embeddings
+    - Information Retrieval
+    - Transfer Learning
+
+- title: "DIVERGEMENT: Novel Approaches to Data Analysis"
+  authors: "Neil Sharma and collaborators"
+  venue: "AusDM 2025 - Australasian Data Mining Conference"
+  year: 2025
+  status: "under_review"
+  type: "conference"
+  links:
+    pdf: "#"
+  abstract: |
+    DIVERGEMENT introduces innovative methods for analyzing divergent data patterns in 
+    complex datasets. The work has applications in anomaly detection, outlier analysis, 
+    and understanding distribution shifts in machine learning systems.
+  keywords:
+    - Data Mining
+    - Anomaly Detection
+    - Statistical Analysis
+    - Machine Learning
+

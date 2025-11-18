@@ -1,0 +1,65 @@
+# Site settings
+title: Neil Sharma
+name: Neil Sharma
+email: neilshar@uoregon.edu
+description: >-
+  PhD Student in Computer Science at University of Oregon.
+  Research focus: Federated Learning, Privacy-Preserving Machine Learning, and Natural Language Processing.
+baseurl: ""
+url: "https://neil7.github.io"
+
+# Build settings
+markdown: kramdown
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - README.md
+
+# Collections
+collections:
+  pages:
+    output: true
+    permalink: /:name/
+
+# Navigation
+header_pages:
+  - _pages/about.md
+  - _pages/research.md
+  - _pages/publications.md
+  - _pages/experience.md
+  - _pages/teaching.md
+  - _pages/contact.md
+
+# Social links
+github_username: neil7
+linkedin_username: neilsharma11
+
+# Google Analytics (optional - add your tracking ID)
+# google_analytics: UA-XXXXXXXXX-X
+
+# Scholar settings (for bibliography)
+scholar:
+  style: apa
+  locale: en
+  source: ./_bibliography
+  bibliography: references.bib
+  bibliography_template: bib
+  replace_strings: true
+  join_strings: true
+  details_dir: bibliography
+  details_layout: bibtex.html
+  details_link: Details
+  query: "@*"
+

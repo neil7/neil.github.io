@@ -1,0 +1,18 @@
+# CNAME File for Custom Domain
+# 
+# If you want to use a custom domain (e.g., neilsharma.com instead of neil7.github.io):
+# 
+# 1. Rename this file from "CNAME.example" to "CNAME" (no extension)
+# 2. Replace the line below with your domain name
+# 3. Configure DNS at your domain registrar (see SETUP_GUIDE.md for instructions)
+# 
+# Example:
+# neilsharma.com
+# 
+# OR with www subdomain:
+# www.neilsharma.com
+# 
+# Delete this file if you're not using a custom domain.
+
+yourdomain.com
+
